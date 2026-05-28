@@ -7,6 +7,7 @@
 #include <signal.h>
 #include <unistd.h>
 
+
 #define MAX_MSG_SIZE 256
 #define WORDS_KEY  1111
 #define VOWELS_KEY 2222

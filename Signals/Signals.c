@@ -5,6 +5,7 @@
 #include <sys/stat.h>
 #include <sys/wait.h>
 
+
 int childA = 0;
 int childB = 0;
 int timeout = 0;

@@ -8,6 +8,7 @@
 #include <sys/shm.h>
 #include <sys/sem.h>
 
+
 /*
  * Shared memory layout:
  *   [0]         : request type  ('W' = words, 'V' = vowels)
